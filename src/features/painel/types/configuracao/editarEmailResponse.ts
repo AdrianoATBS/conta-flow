@@ -1,3 +1,3 @@
-export type editarEmailResponse = {
+export type EditarEmailResponse = {
     novoEmail: string;
 }
