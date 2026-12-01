@@ -1,5 +1,5 @@
 import fetcher from "@/lib/fetcher";
-import { RegistroRequest } from "../types/registro/registroRequest";
+import type { RegistroRequest } from "../types/registro/registroRequest";
 
 export async function registroService(registro: RegistroRequest){
 
