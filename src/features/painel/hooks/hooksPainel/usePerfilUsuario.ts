@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { painelService } from "../../services/painel/painel.services";
 
-export function UsePerfilUsuario() {
+export function usePerfilUsuario() {
         const [nome, setNome] = useState<string>("");
         const [email, setEmail] = useState<string>("");
         const [criadoEm, setCriadoEm] = useState<string>("");
